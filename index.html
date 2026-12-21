@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Video Generator — Turn a photo into an AI video | App on Google Play</title>
+<meta name="description" content="AI Video Generator is an Android app that turns one photo into a short AI video. Pick a style, or build a video from your own photos with music, text and effects.">
+<meta name="google-play-app" content="app-id=com.video.ai.generator.videomaker">
+<meta name="theme-color" content="#FFF7F1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Video Generator — Android app on Google Play">
+<meta property="og:description" content="Turn one photo into a short AI video, or build one from your own photos with music, text and effects.">
+<meta property="og:image" content="assets/img/screen-home.webp">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Video Generator","operatingSystem":"Android","applicationCategory":"MultimediaApplication","description":"Android app that turns one photo into a short AI video and builds videos from your own photos with music, text and effects.","installUrl":"https://play.google.com/store/apps/details?id=com.video.ai.generator.videomaker","author":{"@type":"Organization","name":"STC AI","email":"ismailamahama2020@gmail.com"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I make an AI video from a photo?","acceptedAnswer":{"@type":"Answer","text":"Tap Choose photo on the home screen, pick one picture, then select a style. You can add a filter before you tap Generate. When the video is ready, you can play it, edit it, save it to your gallery or share it."}},
+{"@type":"Question","name":"What kind of photo works well?","acceptedAnswer":{"@type":"Answer","text":"The app suggests a photo of one person facing the camera in good light. If a picture is too small, too large or cannot be read, the app tells you why and lets you choose another one while keeping the style you picked."}},
+{"@type":"Question","name":"Do I need to write a prompt?","acceptedAnswer":{"@type":"Answer","text":"No. An AI video starts from two choices: your photo and a style. Each style has a preview, so you can see the kind of movement it creates before you use it. There is no text description to write."}},
+{"@type":"Question","name":"Can I make a video without using AI?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose Create from photos to arrange several pictures on a timeline, then add transitions, motion, music, text and filters. This video is put together on your phone, so your photos are not sent for AI processing."}},
+{"@type":"Question","name":"Do AI videos use credits?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every AI style shows how many credits it uses, and the Generate button repeats that number before you start. Videos you build on your phone with Create from photos do not use credits."}},
+{"@type":"Question","name":"What format are the videos?","acceptedAnswer":{"@type":"Answer","text":"Videos are vertical, in a 9:16 frame that fills a phone screen, and are saved to your gallery as MP4 files. A saved video may carry a small watermark, and AI videos are labelled as AI-generated."}},
+{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"You can create videos and browse the Social feed without signing in. You sign in with Google only when you want a profile or want to post a video to Social. Posts are visible to everyone."}},
+{"@type":"Question","name":"What happens to the photos I upload?","acceptedAnswer":{"@type":"Answer","text":"A photo you submit for an AI video is used only to create the result you asked for and is deleted automatically within 7 days. We do not use your photos or results to train AI models. The Privacy Policy has the details."}},
+{"@type":"Question","name":"Which devices does the app support?","acceptedAnswer":{"@type":"Answer","text":"AI Video Generator is made for Android phones and is distributed through Google Play. Its Google Play page shows whether the app is compatible with your device. You need an internet connection to generate AI videos."}},
+{"@type":"Question","name":"How do I get help?","acceptedAnswer":{"@type":"Answer","text":"Email ismailamahama2020@gmail.com and describe what happened, including your phone model and app version if you can. Use the same address to ask a privacy question or request that your data be deleted."}}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 9 5 3-5 3Z"/></symbol>
+  <symbol id="i-get" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 4-5 5 6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.200 6.800L21 12l-6.800 2.200L12 21l-2.200-6.800L3 12l6.800-2.200Z"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9m5 0h2M4 17h2m5 0h9"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="8.500" cy="17" r="2.500"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><circle cx="9" cy="9" r="6"/><circle cx="15" cy="15" r="6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20h4"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.600 10.500 6.800-4m-6.800 7 6.800 4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt=""><span>AI Video Generator</span></a>
+    <nav class="menu" aria-label="Main">
+      <a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="policies.html">Privacy</a>
+    </nav>
+    <a class="btn btn-main btn-small" href="https://play.google.com/store/apps/details?id=com.video.ai.generator.videomaker">Download</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="label">AI Video Generator for Android, on Google Play</span>
+      <h1>Turn one photo into an AI video</h1>
+      <p class="lead">Pick a photo, choose a style and tap Generate. Or line up several photos and make your own vertical video with music, text and effects. No video editing experience needed.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="https://play.google.com/store/apps/details?id=com.video.ai.generator.videomaker"><svg class="icon" aria-hidden="true"><use href="#i-get"/></svg>Get it on Google Play</a>
+        <a class="btn btn-alt" href="#features">See features</a>
+      </div>
+      <ul class="facts">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Made for Android phones</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Vertical 9:16 videos</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Create without signing in</li>
+      </ul>
+    </div>
+    <div class="stage">
+      <div class="phone"><img src="assets/img/screen-home.webp" width="412" height="915" fetchpriority="high" decoding="async" alt="AI Video Generator home screen with a Choose photo button and rows of video styles"></div>
+      <div class="phone"><img src="assets/img/screen-result.webp" width="412" height="915" decoding="async" alt="Finished AI video of a woman in a lilac robe, with Save, Share, Edit and Redo buttons"></div>
+    </div>
+  </div>
+</section>
+
+<section class="points" aria-label="Highlights">
+  <ul class="wrap">
+    <li><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg></span><h2>One photo is enough</h2><p>Start with a single picture from your phone and let the style you choose add the movement.</p></li>
+    <li><span class="tile v"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><h2>Styles with previews</h2><p>Watch an example of each style first, so you know what you are asking for before you generate.</p></li>
+    <li><span class="tile s"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><h2>On-device maker</h2><p>Combine your photos into a video on the phone itself, without sending them for AI processing.</p></li>
+    <li><span class="tile m"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></span><h2>Ready to post</h2><p>Save a vertical video to your gallery, then share it with the apps you already use.</p></li>
+  </ul>
+</section>
+
+<section>
+  <div class="wrap why">
+    <h2>Why AI Video Generator?</h2>
+    <div>
+      <p>You have a photo you love and an idea for a short video, but a full editing app means timelines, layers and a long evening. AI Video Generator shortens the path. For an AI video you make two choices, a photo and a style, and the app creates the clip. When you want more say over the result, the photo maker gives you simple tools for order, timing, sound and text. Both routes end with a vertical video you can keep.</p>
+      <ul class="ticks">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No prompt to write: the photo and style are all it needs</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Edit the AI result with music, text and filters before saving</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Browse styles by category: Anime, Cinematic, Cartoon, Artistic and Fun</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="features">
+  <div class="wrap">
+    <div class="head"><h2>What you can make</h2><p>Four things to do with the photos already on your phone.</p></div>
+
+    <article class="row">
+      <div class="shot"><div class="phone"><img src="assets/img/screen-create.webp" width="412" height="915" loading="lazy" decoding="async" alt="New AI video screen with a chosen photo, a row of styles and photo filters"></div></div>
+      <div class="copy">
+        <span class="label">Photo to AI video</span>
+        <h3>Bring a still photo to life</h3>
+        <p>Choose a photo, pick a style and generate. The app checks your picture first and tells you if it cannot be used, so you are not left guessing. You can begin from either side: open a style you like and add a photo, or start with the photo and compare styles underneath it. If you want another take, Redo keeps your photo and style in place.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Swap the photo without losing your chosen style</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Apply a look such as Vivid, Warm, Cool, B&amp;W or Retro first</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>See the credits a style uses before you tap Generate</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="shot v"><div class="phone"><img src="assets/img/screen-photos.webp" width="412" height="915" loading="lazy" decoding="async" alt="Local Maker with five photos in order and the Fade transition selected"></div></div>
+      <div class="copy">
+        <span class="label">Create from photos</span>
+        <h3>Build a video from your own photos</h3>
+        <p>Select a set of pictures from a trip, a birthday or a slow weekend and arrange them into one video. Set how long each photo stays on screen, choose whether it fits inside the frame or fills it, and play the result as you go. The work happens on your phone, uses no credits, and does not need your photos to be uploaded.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Reorder photos and set the time for each one</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Works with JPG, PNG, WEBP and HEIC pictures</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Undo a change you did not like</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="shot s"><div class="phone"><img src="assets/img/screen-text.webp" width="412" height="915" loading="lazy" decoding="async" alt="Edit text panel with font, color and style choices for the caption Golden days"></div></div>
+      <div class="copy">
+        <span class="label">Text on video</span>
+        <h3>Add words that match the mood</h3>
+        <p>Give a video a title, a date or a short line that explains the moment. Type your text, choose a font and color, then drag it to the spot where it reads well. In a video made from photos, one caption can stay on screen throughout or belong to a single picture, and it follows that picture when you change the order.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Shadow, outline and glow styles for readable captions</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Drag to move text and pinch to resize it</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Use several text layers in the same video</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="shot m"><div class="phone"><img src="assets/img/screen-social.webp" width="412" height="915" loading="lazy" decoding="async" alt="Social feed showing a two-column grid of vertical videos with their creators"></div></div>
+      <div class="copy">
+        <span class="label">Social feed</span>
+        <h3>Watch and post short videos</h3>
+        <p>Open the Social tab to see videos other people have posted from the app, newest first. You can watch as a guest and swipe from one video to the next. When you have something to show, sign in with Google, add a caption and post it to your profile. Nothing you make is posted until you choose to post it.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>AI videos carry an AI label in the feed</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Report a post or block a person you do not want to see</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Delete your own posts whenever you like</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head"><h2>More tools for the finish</h2><p>Small controls that make a clip feel like yours.</p></div>
+    <div class="cards three">
+      <div class="card"><span class="tile v"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>Style library</h3><p>Look through trending, new and dance styles, or filter by Anime, Cinematic, Cartoon, Artistic and Fun.</p></div>
+      <div class="card"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-music"/></svg></span><h3>Music</h3><p>Pick a track from the library or an audio file on your phone, then choose which part plays and how loud.</p></div>
+      <div class="card"><span class="tile s"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span><h3>Transitions and motion</h3><p>Move between photos with Fade, Zoom or Slide, and add motion to one picture or all of them.</p></div>
+      <div class="card"><span class="tile m"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span><h3>Filters</h3><p>Change the color of a photo or a finished clip, and return to Original if the first version was better.</p></div>
+      <div class="card"><span class="tile v"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg></span><h3>Generate in the background</h3><p>Leave the progress screen while an AI video is being made. The home screen shows when it is ready to open.</p></div>
+      <div class="card"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></span><h3>Save and share</h3><p>Keep the finished video in your gallery as an MP4, or send it through the Android share menu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="how">
+  <div class="wrap">
+    <div class="head"><h2>How it works</h2><p>From a photo in your gallery to a video you can share.</p></div>
+    <ol class="steps">
+      <li><h3>Pick a photo</h3><p>Install the app from Google Play and tap Choose photo. A clear picture of one person facing the camera, in good light, is a sensible place to start.</p></li>
+      <li><h3>Choose a style</h3><p>Compare the styles, play a preview and select one. Add a filter if you like, then tap Generate. You can wait or carry on using the app.</p></li>
+      <li><h3>Edit, save and share</h3><p>Play the finished video and add music, text or a filter if it needs one. Save it to your gallery, share it, or post it to Social.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head"><h2>Made for everyday video ideas</h2><p>A few ways to use it, depending on what you have in your gallery.</p></div>
+    <div class="cards three">
+      <div class="card"><h3>People who post short videos</h3><p>Turn a portrait into a moving clip when you have no footage to work with. The vertical frame suits short-video feeds, and a caption gives viewers some context.</p></div>
+      <div class="card"><h3>Friends and families</h3><p>Collect photos from a birthday or a day out, put them in order, add a song and a title, and send one video instead of a long run of pictures.</p></div>
+      <div class="card"><h3>First-time video makers</h3><p>Skip the timeline. Start with a style and a photo, look at the result, then try the music, text and filter tools one at a time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="screenshots">
+  <div class="wrap"><div class="head"><h2>A look inside the app</h2><p>Swipe or scroll sideways to see more screens.</p></div></div>
+  <ul class="gallery" tabindex="0" aria-label="App screenshots">
+    <li><div class="phone"><img src="assets/img/screen-home.webp" width="412" height="915" loading="lazy" decoding="async" alt="Home screen with styles that are popular this week"></div><p>Start from the home screen</p></li>
+    <li><div class="phone"><img src="assets/img/screen-style.webp" width="412" height="915" loading="lazy" decoding="async" alt="Full-screen preview of the Viral Pulse style with a Use this style button"></div><p>Preview a style first</p></li>
+    <li><div class="phone"><img src="assets/img/screen-result.webp" width="412" height="915" loading="lazy" decoding="async" alt="AI-generated video playing on the result screen"></div><p>Play your AI video</p></li>
+    <li><div class="phone"><img src="assets/img/screen-music.webp" width="412" height="915" loading="lazy" decoding="async" alt="Music screen with an audio file from the phone and a trim control"></div><p>Trim your own music</p></li>
+    <li><div class="phone"><img src="assets/img/screen-saved.webp" width="412" height="915" loading="lazy" decoding="async" alt="Finished photo video marked as saved to gallery"></div><p>Saved to your gallery</p></li>
+    <li><div class="phone"><img src="assets/img/screen-profile.webp" width="412" height="915" loading="lazy" decoding="async" alt="Personal profile with two posted videos"></div><p>Your posts in one profile</p></li>
+  </ul>
+</section>
+
+<section id="privacy">
+  <div class="wrap">
+    <div class="head"><h2>Your photos, your decision</h2><p>What happens to the pictures you use in the app.</p></div>
+    <dl class="control">
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>Only the photos you select</dt><dd>You choose pictures in the Android photo picker. The app does not ask to read your whole library.</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Uploads deleted within 7 days</dt><dd>Photos you submit for an AI video are removed automatically after they have done their job.</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Not used for training, not sold</dt><dd>We do not train AI models on your photos or results, and we do not sell your personal information.</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg>Ask for deletion at any time</dt><dd>Send one email and we will delete your personal information. <a href="policies.html#delete-data">See how deletion works</a>.</dd></div>
+    </dl>
+    <p class="more"><a href="policies.html">Read the full Privacy Policy</a></p>
+  </div>
+</section>
+
+<section class="white" id="faq">
+  <div class="wrap">
+    <div class="head"><h2>Questions and answers</h2></div>
+    <div class="faq">
+      <details open><summary>How do I make an AI video from a photo?</summary><p>Tap Choose photo on the home screen, pick one picture, then select a style. You can add a filter before you tap Generate. When the video is ready, you can play it, edit it, save it to your gallery or share it.</p></details>
+      <details><summary>What kind of photo works well?</summary><p>The app suggests a photo of one person facing the camera in good light. If a picture is too small, too large or cannot be read, the app tells you why and lets you choose another one while keeping the style you picked.</p></details>
+      <details><summary>Do I need to write a prompt?</summary><p>No. An AI video starts from two choices: your photo and a style. Each style has a preview, so you can see the kind of movement it creates before you use it. There is no text description to write.</p></details>
+      <details><summary>Can I make a video without using AI?</summary><p>Yes. Choose Create from photos to arrange several pictures on a timeline, then add transitions, motion, music, text and filters. This video is put together on your phone, so your photos are not sent for AI processing.</p></details>
+      <details><summary>Do AI videos use credits?</summary><p>Yes. Every AI style shows how many credits it uses, and the Generate button repeats that number before you start. Videos you build on your phone with Create from photos do not use credits.</p></details>
+      <details><summary>What format are the videos?</summary><p>Videos are vertical, in a 9:16 frame that fills a phone screen, and are saved to your gallery as MP4 files. A saved video may carry a small watermark, and AI videos are labelled as AI-generated.</p></details>
+      <details><summary>Do I need an account?</summary><p>You can create videos and browse the Social feed without signing in. You sign in with Google only when you want a profile or want to post a video to Social. Posts are visible to everyone.</p></details>
+      <details><summary>What happens to the photos I upload?</summary><p>A photo you submit for an AI video is used only to create the result you asked for and is deleted automatically within 7 days. We do not use your photos or results to train AI models. The <a href="policies.html">Privacy Policy</a> has the details.</p></details>
+      <details><summary>Which devices does the app support?</summary><p>AI Video Generator is made for Android phones and is distributed through Google Play. Its Google Play page shows whether the app is compatible with your device. You need an internet connection to generate AI videos.</p></details>
+      <details><summary>How do I get help?</summary><p>Email <a class="mail" href="mailto:ismailamahama2020@gmail.com">ismailamahama2020@gmail.com</a> and describe what happened, including your phone model and app version if you can. Use the same address to ask a privacy question or request that your data be deleted.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="download">
+  <div class="wrap">
+    <img src="assets/icon.svg" width="72" height="72" alt="" loading="lazy">
+    <h2>Get the app and pick a photo</h2>
+    <p>AI Video Generator is an Android app on Google Play. Choose one picture and see what a style does with it.</p>
+    <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.video.ai.generator.videomaker"><svg class="icon" aria-hidden="true"><use href="#i-get"/></svg>Get it on Google Play</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt=""><span>AI Video Generator</span></a>
+        <p>An Android app that turns photos into short vertical videos.</p>
+        <p id="contact">Contact STC AI: <a class="mail" href="mailto:ismailamahama2020@gmail.com">ismailamahama2020@gmail.com</a></p>
+      </div>
+      <div><h2>The app</h2><ul><li><a href="index.html">Home</a></li><li><a href="#features">Features</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="policies.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="policies.html#delete-data">Delete your data</a></li></ul></div>
+    </div>
+    <p class="legal-line">© 2026 STC AI. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
